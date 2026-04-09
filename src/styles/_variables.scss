@@ -1,0 +1,32 @@
+// Typography
+$font-display: 'DM Serif Display', Georgia, serif;
+$font-body: 'DM Sans', system-ui, sans-serif;
+$font-mono: 'JetBrains Mono', 'Courier New', monospace;
+
+// Color palette — refined, editorial, professional
+// Warm off-white background, deep slate text, dusty teal accent
+$color-bg: #F7F5F2;
+$color-surface: #FFFFFF;
+$color-text-primary: #1C2230;
+$color-text-secondary: #5A6478;
+$color-accent: #4A7C7E;        // dusty teal — adjust to taste
+$color-accent-light: #E8F0F0;
+$color-border: #E2DDD8;
+$color-rule: #D4CFC9;
+
+// Spacing scale
+$space-xs: 0.25rem;
+$space-sm: 0.5rem;
+$space-md: 1rem;
+$space-lg: 1.5rem;
+$space-xl: 2.5rem;
+$space-2xl: 4rem;
+$space-3xl: 6rem;
+
+// Layout
+$max-width: 860px;
+$max-width-wide: 1100px;
+
+// Breakpoints
+$bp-mobile: 640px;
+$bp-tablet: 900px;

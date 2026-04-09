@@ -1,0 +1,60 @@
+@use '../../styles/variables' as *;
+
+.nav {
+  border-bottom: 1px solid $color-border;
+  background-color: $color-bg;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.inner {
+  max-width: $max-width-wide;
+  margin: 0 auto;
+  padding: $space-md $space-xl;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  @media (max-width: $bp-mobile) {
+    padding: $space-md $space-lg;
+  }
+}
+
+.name {
+  font-family: $font-display;
+  font-size: 1.1rem;
+  color: $color-text-primary;
+  text-decoration: none;
+  letter-spacing: 0.01em;
+
+  &:hover {
+    text-decoration: none;
+    color: $color-accent;
+  }
+}
+
+.links {
+  display: flex;
+  gap: $space-lg;
+}
+
+.link {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: $color-text-secondary;
+  text-decoration: none;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  transition: color 0.15s ease;
+
+  &:hover {
+    color: $color-text-primary;
+    text-decoration: none;
+  }
+}
+
+.active {
+  color: $color-accent;
+  border-bottom: 1px solid $color-accent;
+}
