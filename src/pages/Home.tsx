@@ -71,7 +71,7 @@ export default function Home() {
               as the code.
             </p>
           </div>
-          <img  className={styles.headshot} src="src/pages/assets/headshot.jpg" alt="Amanda Larson" />
+          <img  className={styles.headshot} src="/headshot.jpg" alt="Amanda Larson" />
         </div>
       </header>
 
